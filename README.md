@@ -17,6 +17,7 @@
 - [peazip](https://peazip.github.io/)：解压缩工具（开源）
 - [Rectangle](https://github.com/rxhanson/Rectangle)：多窗口管理工具（开源）
 - [RDM](https://github.com/avibrazil/RDM)：轻松将 `Mac Retina` 显示器设置为更高的分辨率（开源）
+- [ReMynd](https://remyndai.com) - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ## 系统管理
 
